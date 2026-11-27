@@ -1,0 +1,18 @@
+{
+  "name": "agentic-explainer-videos",
+  "version": "1.0.0",
+  "description": "Narrated explainer videos for the Agentic AI Engineering notes",
+  "scripts": {
+    "render": "remotion render src/index.ts Story"
+  },
+  "author": "Vinay Joshi",
+  "dependencies": {
+    "@remotion/cli": "^4.0.547",
+    "@remotion/renderer": "^4.0.547",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.547",
+    "zod": "^3.25.76"
+  },
+  "private": true
+}
