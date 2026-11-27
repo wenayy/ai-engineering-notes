@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"><style>text{fill:#e6e8ee}.T{font-size:22px;font-weight:700}.B{font-size:16px;font-weight:700;text-anchor:middle}.S{font-size:12px;text-anchor:middle}.L{font-size:13px;fill:#8c92a0;text-anchor:middle;paint-order:stroke;stroke:#111318;stroke-width:5px}.C{font-size:17px;text-anchor:middle}.N{font-size:15px;fill:#8c92a0;text-anchor:end}.K{font-size:13px;font-weight:700;fill:#ecad0a}.E{fill:none;stroke:#6e7482;stroke-width:2px;marker-end:url(#a)}.EY{fill:none;stroke:#ecad0a;stroke-width:4px;marker-end:url(#b)}.R{fill:none;stroke:#ecad0a;stroke-width:3px}.h{opacity:0;animation:9.07s infinite step-end}.k0{animation-name:k0}@keyframes k0{0%{opacity:0}15.43%{opacity:1}28.15%{opacity:0}}.k1{animation-name:k1}@keyframes k1{0%{opacity:0}28.15%{opacity:1}40.88%{opacity:0}}.k2{animation-name:k2}@keyframes k2{0%{opacity:0}53.61%{opacity:1}66.34%{opacity:0}}.k3{animation-name:k3}@keyframes k3{0%{opacity:0}66.34%{opacity:1}79.06%{opacity:0}}.k4{animation-name:k4}@keyframes k4{0%{opacity:0}40.88%{opacity:1}53.61%{opacity:0}}.k5{animation-name:k5}@keyframes k5{0%{opacity:0}15.43%{opacity:1}26.25%{opacity:0}}.k6{animation-name:k6}@keyframes k6{0%{opacity:0}28.15%{opacity:1}38.98%{opacity:0}}.k7{animation-name:k7}@keyframes k7{0%{opacity:0}40.88%{opacity:1}51.70%{opacity:0}}.k8{animation-name:k8}@keyframes k8{0%{opacity:0}53.61%{opacity:1}64.43%{opacity:0}}.k9{animation-name:k9}@keyframes k9{0%{opacity:0}66.34%{opacity:1}77.16%{opacity:0}}.k10{animation-name:k10}@keyframes k10{0%{opacity:1}15.43%{opacity:0}}.k11{animation-name:k11}@keyframes k11{0%{opacity:0}79.06%{opacity:1}100%{opacity:1}}</style><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6e7482"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#ecad0a"/></marker></defs><rect width="960" height="560" fill="#111318"/>
+<text x="24" y="40" class="T">Week 5 project: the Agent Loop — an agent that leads agents</text>
+<path id="p0" d="M387 140Q292 181 180 230" class="E"/>
+<path d="M387 140Q292 181 180 230" class="EY h k0"/>
+<path id="p1" d="M190 292Q292 328 380 360" class="E"/>
+<path d="M190 292Q292 328 380 360" class="EY h k1"/>
+<path id="p2" d="M433 140Q386 181 330 230" class="E"/>
+<path d="M433 140Q386 181 330 230" class="EY h k0"/>
+<path id="p3" d="M338 295Q386 328 430 360" class="E"/>
+<path d="M338 295Q386 328 430 360" class="EY h k1"/>
+<path id="p4" d="M480 140Q480 181 480 230" class="E"/>
+<path d="M480 140Q480 181 480 230" class="EY h k0"/>
+<path id="p5" d="M480 295Q480 328 480 360" class="E"/>
+<path d="M480 295Q480 328 480 360" class="EY h k1"/>
+<path id="p6" d="M526 140Q574 181 631 230" class="E"/>
+<path d="M526 140Q574 181 631 230" class="EY h k0"/>
+<path id="p7" d="M622 295Q574 328 529 360" class="E"/>
+<path d="M622 295Q574 328 529 360" class="EY h k1"/>
+<path id="p8" d="M572 140Q668 181 781 230" class="E"/>
+<path d="M572 140Q668 181 781 230" class="EY h k0"/>
+<path id="p9" d="M772 292Q668 328 579 360" class="E"/>
+<path d="M772 292Q668 328 579 360" class="EY h k1"/>
+<path id="p10" d="M555 140Q692 213 802 380" class="E"/>
+<path d="M555 140Q692 213 802 380" class="EY h k2"/>
+<text x="686" y="223" class="L">test_game</text>
+<path id="p11" d="M759 380Q612 301 506 140" class="E"/>
+<path d="M759 380Q612 301 506 140" class="EY h k3"/>
+<text x="622" y="267" class="L">verdict</text>
+<path id="p12" d="M330 403Q305 404 230 409" class="E"/>
+<path d="M330 403Q305 404 230 409" class="EY h k4"/>
+<rect x="354" y="54" width="252" height="92" rx="18" class="R h k3"/>
+<rect x="360" y="60" width="240" height="80" rx="12" fill="#8250be"/>
+<text x="480" y="97" class="B">Orchestrator</text>
+<text x="480" y="117" class="S">Google ADK agent</text>
+<rect x="14" y="224" width="182" height="77" rx="18" class="R h k0"/>
+<rect x="20" y="230" width="170" height="65" rx="12" fill="#2d80b4"/>
+<text x="105" y="260" class="B">ADK</text>
+<text x="105" y="280" class="S">worker</text>
+<rect x="202" y="224" width="182" height="77" rx="18" class="R h k0"/>
+<rect x="208" y="230" width="170" height="65" rx="12" fill="#ff7a00"/>
+<text x="293" y="260" class="B">Strands</text>
+<text x="293" y="280" class="S">worker</text>
+<rect x="390" y="224" width="182" height="77" rx="18" class="R h k0"/>
+<rect x="396" y="230" width="170" height="65" rx="12" fill="#c8508c"/>
+<text x="481" y="260" class="B">Pydantic AI</text>
+<text x="481" y="280" class="S">worker</text>
+<rect x="578" y="224" width="182" height="77" rx="18" class="R h k0"/>
+<rect x="584" y="230" width="170" height="65" rx="12" fill="#149696"/>
+<text x="669" y="260" class="B">MS Agent Fw</text>
+<text x="669" y="280" class="S">worker</text>
+<rect x="766" y="224" width="182" height="77" rx="18" class="R h k0"/>
+<rect x="772" y="230" width="170" height="65" rx="12" fill="#2ea05a"/>
+<text x="857" y="260" class="B">Mastra (TS)</text>
+<text x="857" y="280" class="S">worker</text>
+<rect x="324" y="354" width="312" height="82" rx="18" class="R h k1"/>
+<rect x="330" y="360" width="300" height="70" rx="12" fill="#464c5a"/>
+<text x="480" y="392" class="B">Shared SQLite board</text>
+<text x="480" y="412" class="S">goals → steps → done</text>
+<rect x="714" y="374" width="222" height="82" rx="18" class="R h k2"/>
+<rect x="720" y="380" width="210" height="70" rx="12" fill="#d24646"/>
+<text x="825" y="412" class="B">QA agent</text>
+<text x="825" y="432" class="S">Playwright browser</text>
+<rect x="24" y="374" width="212" height="82" rx="18" class="R h k4"/>
+<rect x="30" y="380" width="200" height="70" rx="12" fill="#ecad0a"/>
+<text x="130" y="412" class="B">site/ arcade</text>
+<text x="130" y="432" class="S">5 language games</text>
+<g class="h k5"><animateMotion dur="9.07s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.154;0.250;1"><mpath href="#p0"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="110" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">launch_worker</text></g>
+<g class="h k5"><animateMotion dur="9.07s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.154;0.250;1"><mpath href="#p2"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k5"><animateMotion dur="9.07s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.154;0.250;1"><mpath href="#p4"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k5"><animateMotion dur="9.07s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.154;0.250;1"><mpath href="#p6"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k5"><animateMotion dur="9.07s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.154;0.250;1"><mpath href="#p8"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k6"><animateMotion dur="9.07s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.282;0.377;1"><mpath href="#p1"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k6"><animateMotion dur="9.07s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.282;0.377;1"><mpath href="#p3"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k6"><animateMotion dur="9.07s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.282;0.377;1"><mpath href="#p5"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k6"><animateMotion dur="9.07s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.282;0.377;1"><mpath href="#p7"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k6"><animateMotion dur="9.07s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.282;0.377;1"><mpath href="#p9"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k7"><animateMotion dur="9.07s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.409;0.504;1"><mpath href="#p12"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="51" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">games</text></g>
+<g class="h k8"><animateMotion dur="9.07s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.536;0.632;1"><mpath href="#p10"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="81" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">play game</text></g>
+<g class="h k9"><animateMotion dur="9.07s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.663;0.759;1"><mpath href="#p11"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="66" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">broken!</text></g>
+<rect x="20" y="498" width="920" height="46" rx="10" fill="#282c36"/>
+<text x="480" y="527" class="C h k10">Day 5: the same 5 workers you built all week, now a TEAM</text>
+<text x="480" y="527" class="C h k0">launch_worker() ×5 — every framework builds a game at the same time (subprocesses)</text>
+<text x="480" y="527" class="C h k1">Each worker: read board → plan steps → do them → tick off (the INNER loop)</text>
+<text x="480" y="527" class="C h k4">wait_for_team() paints the board live</text>
+<text x="480" y="527" class="C h k2">test_game(): a QA agent opens each game in a real browser and clicks around</text>
+<text x="480" y="527" class="C h k3">Broken → relaunch_worker(framework, problem) — one fix attempt each</text>
+<text x="480" y="527" class="C h k11">Agent owns the DECISIONS • tools own the MECHANICS (deterministic, brittle work)</text>
+</svg>

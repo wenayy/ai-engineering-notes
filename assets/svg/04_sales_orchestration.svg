@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"><style>text{fill:#e6e8ee}.T{font-size:22px;font-weight:700}.B{font-size:16px;font-weight:700;text-anchor:middle}.S{font-size:12px;text-anchor:middle}.L{font-size:13px;fill:#8c92a0;text-anchor:middle;paint-order:stroke;stroke:#111318;stroke-width:5px}.C{font-size:17px;text-anchor:middle}.N{font-size:15px;fill:#8c92a0;text-anchor:end}.K{font-size:13px;font-weight:700;fill:#ecad0a}.E{fill:none;stroke:#6e7482;stroke-width:2px;marker-end:url(#a)}.EY{fill:none;stroke:#ecad0a;stroke-width:4px;marker-end:url(#b)}.R{fill:none;stroke:#ecad0a;stroke-width:3px}.h{opacity:0;animation:9.82s infinite step-end}.k0{animation-name:k0}@keyframes k0{0%{opacity:0}15.27%{opacity:1}27.04%{opacity:0}}.k1{animation-name:k1}@keyframes k1{0%{opacity:0}27.04%{opacity:1}38.80%{opacity:0}}.k2{animation-name:k2}@keyframes k2{0%{opacity:0}47.96%{opacity:1}59.73%{opacity:0}}.k3{animation-name:k3}@keyframes k3{0%{opacity:0}69.91%{opacity:1}81.67%{opacity:0}}.k4{animation-name:k4}@keyframes k4{0%{opacity:0}38.80%{opacity:1}47.96%{opacity:0}}.k5{animation-name:k5}@keyframes k5{0%{opacity:0}15.27%{opacity:1}25.27%{opacity:0}}.k6{animation-name:k6}@keyframes k6{0%{opacity:0}27.04%{opacity:1}37.04%{opacity:0}}.k7{animation-name:k7}@keyframes k7{0%{opacity:0}47.96%{opacity:1}57.96%{opacity:0}}.k8{animation-name:k8}@keyframes k8{0%{opacity:0}69.91%{opacity:1}79.91%{opacity:0}}.k9{animation-name:k9}@keyframes k9{0%{opacity:1}15.27%{opacity:0}}.k10{animation-name:k10}@keyframes k10{0%{opacity:0}59.73%{opacity:1}69.91%{opacity:0}}.k11{animation-name:k11}@keyframes k11{0%{opacity:0}81.67%{opacity:1}100%{opacity:1}}</style><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6e7482"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#ecad0a"/></marker></defs><rect width="960" height="540" fill="#111318"/>
+<text x="24" y="40" class="T">Week 2: Orchestrating the SDR (Sales Development Rep)</text>
+<path id="p0" d="M207 215Q274 180 352 140" class="E"/>
+<path d="M207 215Q274 180 352 140" class="EY h k0"/>
+<path id="p1" d="M352 140Q274 180 207 215" class="E"/>
+<path d="M352 140Q274 180 207 215" class="EY h k1"/>
+<path id="p2" d="M220 247Q275 242 330 237" class="E"/>
+<path d="M220 247Q275 242 330 237" class="EY h k0"/>
+<path id="p3" d="M330 237Q275 242 220 247" class="E"/>
+<path d="M330 237Q275 242 220 247" class="EY h k1"/>
+<path id="p4" d="M220 286Q275 305 330 323" class="E"/>
+<path d="M220 286Q275 305 330 323" class="EY h k0"/>
+<path id="p5" d="M330 323Q275 305 220 286" class="E"/>
+<path d="M330 323Q275 305 220 286" class="EY h k1"/>
+<path id="p6" d="M220 236Q427 195 640 237" class="E"/>
+<path d="M220 236Q427 195 640 237" class="EY h k2"/>
+<path id="p7" d="M208 295Q411 397 640 417" class="E"/>
+<path d="M208 295Q411 397 640 417" class="EY h k3"/>
+<text x="418" y="363" class="L">handoff</text>
+<rect x="34" y="209" width="192" height="92" rx="18" class="R h k1"/>
+<rect x="34" y="209" width="192" height="92" rx="18" class="R h k4"/>
+<rect x="40" y="215" width="180" height="80" rx="12" fill="#8250be"/>
+<text x="130" y="252" class="B">Sales Manager</text>
+<text x="130" y="272" class="S">planning agent</text>
+<rect x="324" y="64" width="192" height="82" rx="18" class="R h k0"/>
+<rect x="330" y="70" width="180" height="70" rx="12" fill="#ff7a00"/>
+<text x="420" y="102" class="B">Professional</text>
+<text x="420" y="122" class="S">agent .as_tool()</text>
+<rect x="324" y="189" width="192" height="82" rx="18" class="R h k0"/>
+<rect x="330" y="195" width="180" height="70" rx="12" fill="#ff7a00"/>
+<text x="420" y="227" class="B">Humorous</text>
+<text x="420" y="247" class="S">agent .as_tool()</text>
+<rect x="324" y="314" width="192" height="82" rx="18" class="R h k0"/>
+<rect x="330" y="320" width="180" height="70" rx="12" fill="#ff7a00"/>
+<text x="420" y="352" class="B">Executive</text>
+<text x="420" y="372" class="S">agent .as_tool()</text>
+<rect x="634" y="209" width="182" height="92" rx="18" class="R h k2"/>
+<rect x="640" y="215" width="170" height="80" rx="12" fill="#2ea05a"/>
+<text x="725" y="252" class="B">send_email</text>
+<text x="725" y="272" class="S">@function_tool</text>
+<rect x="634" y="384" width="182" height="82" rx="18" class="R h k3"/>
+<rect x="640" y="390" width="170" height="70" rx="12" fill="#2d80b4"/>
+<text x="725" y="422" class="B">Sales Picker</text>
+<text x="725" y="442" class="S">handoff target</text>
+<g class="h k5"><animateMotion dur="9.82s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.153;0.241;1"><mpath href="#p0"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="95" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">write email</text></g>
+<g class="h k5"><animateMotion dur="9.82s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.153;0.241;1"><mpath href="#p2"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k5"><animateMotion dur="9.82s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.153;0.241;1"><mpath href="#p4"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k6"><animateMotion dur="9.82s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.270;0.359;1"><mpath href="#p1"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="51" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">draft</text></g>
+<g class="h k6"><animateMotion dur="9.82s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.270;0.359;1"><mpath href="#p3"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k6"><animateMotion dur="9.82s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.270;0.359;1"><mpath href="#p5"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k7"><animateMotion dur="9.82s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.480;0.568;1"><mpath href="#p6"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="88" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">best email</text></g>
+<g class="h k8"><animateMotion dur="9.82s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.699;0.787;1"><mpath href="#p7"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="103" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">conversation</text></g>
+<rect x="20" y="478" width="920" height="46" rx="10" fill="#282c36"/>
+<text x="480" y="507" class="C h k9">One agent can use OTHER agents as tools</text>
+<text x="480" y="507" class="C h k0">Tool call ×3: &quot;write a sales email&quot; (each draft from a different style)</text>
+<text x="480" y="507" class="C h k1">Agents-as-tools: control comes BACK (A → B → A)</text>
+<text x="480" y="507" class="C h k4">The manager compares the 3 drafts and picks the best one</text>
+<text x="480" y="507" class="C h k2">Then calls the send_email tool (a plain python function)</text>
+<text x="480" y="507" class="C h k10">Alternative: a HANDOFF passes control ACROSS (A → B), it never comes back</text>
+<text x="480" y="507" class="C h k3">Handoff = A → B (one-way). Ed finds handoffs less reliable than tools.</text>
+<text x="480" y="507" class="C h k11">My memory trick: TOOL = Boomerang (comes back)   •   HANDOFF = Relay baton (passed on)</text>
+</svg>

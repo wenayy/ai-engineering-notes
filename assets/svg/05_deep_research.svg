@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"><style>text{fill:#e6e8ee}.T{font-size:22px;font-weight:700}.B{font-size:16px;font-weight:700;text-anchor:middle}.S{font-size:12px;text-anchor:middle}.L{font-size:13px;fill:#8c92a0;text-anchor:middle;paint-order:stroke;stroke:#111318;stroke-width:5px}.C{font-size:17px;text-anchor:middle}.N{font-size:15px;fill:#8c92a0;text-anchor:end}.K{font-size:13px;font-weight:700;fill:#ecad0a}.E{fill:none;stroke:#6e7482;stroke-width:2px;marker-end:url(#a)}.EY{fill:none;stroke:#ecad0a;stroke-width:4px;marker-end:url(#b)}.R{fill:none;stroke:#ecad0a;stroke-width:3px}.h{opacity:0;animation:8.62s infinite step-end}.k0{animation-name:k0}@keyframes k0{0%{opacity:0}15.08%{opacity:1}28.48%{opacity:0}}.k1{animation-name:k1}@keyframes k1{0%{opacity:0}28.48%{opacity:1}41.88%{opacity:0}}.k2{animation-name:k2}@keyframes k2{0%{opacity:0}41.88%{opacity:1}55.28%{opacity:0}}.k3{animation-name:k3}@keyframes k3{0%{opacity:0}65.72%{opacity:1}79.12%{opacity:0}}.k4{animation-name:k4}@keyframes k4{0%{opacity:0}55.28%{opacity:1}65.72%{opacity:0}}.k5{animation-name:k5}@keyframes k5{0%{opacity:0}15.08%{opacity:1}26.47%{opacity:0}}.k6{animation-name:k6}@keyframes k6{0%{opacity:0}28.48%{opacity:1}39.87%{opacity:0}}.k7{animation-name:k7}@keyframes k7{0%{opacity:0}41.88%{opacity:1}53.27%{opacity:0}}.k8{animation-name:k8}@keyframes k8{0%{opacity:0}65.72%{opacity:1}77.11%{opacity:0}}.k9{animation-name:k9}@keyframes k9{0%{opacity:1}15.08%{opacity:0}}.k10{animation-name:k10}@keyframes k10{0%{opacity:0}79.12%{opacity:1}100%{opacity:1}}</style><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6e7482"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#ecad0a"/></marker></defs><rect width="960" height="540" fill="#111318"/>
+<text x="24" y="40" class="T">Week 2: Deep Research (orchestrated by CODE)</text>
+<path id="p0" d="M160 260Q185 260 200 260" class="E"/>
+<path d="M160 260Q185 260 200 260" class="EY h k0"/>
+<path id="p1" d="M316 225Q375 175 439 120" class="E"/>
+<path d="M316 225Q375 175 439 120" class="EY h k1"/>
+<path id="p2" d="M510 120Q574 175 633 225" class="E"/>
+<path d="M510 120Q574 175 633 225" class="EY h k2"/>
+<path id="p3" d="M350 228Q375 217 404 205" class="E"/>
+<path d="M350 228Q375 217 404 205" class="EY h k1"/>
+<path id="p4" d="M545 205Q575 217 600 228" class="E"/>
+<path d="M545 205Q575 217 600 228" class="EY h k2"/>
+<path id="p5" d="M350 260Q375 260 400 260" class="E"/>
+<path d="M350 260Q375 260 400 260" class="EY h k1"/>
+<path id="p6" d="M550 260Q575 260 600 260" class="E"/>
+<path d="M550 260Q575 260 600 260" class="EY h k2"/>
+<path id="p7" d="M350 291Q375 302 404 315" class="E"/>
+<path d="M350 291Q375 302 404 315" class="EY h k1"/>
+<path id="p8" d="M545 315Q575 302 600 291" class="E"/>
+<path d="M545 315Q575 302 600 291" class="EY h k2"/>
+<path id="p9" d="M316 295Q375 345 439 400" class="E"/>
+<path d="M316 295Q375 345 439 400" class="EY h k1"/>
+<path id="p10" d="M510 400Q574 345 633 295" class="E"/>
+<path d="M510 400Q574 345 633 295" class="EY h k2"/>
+<path id="p11" d="M750 260Q767 260 790 260" class="E"/>
+<path d="M750 260Q767 260 790 260" class="EY h k3"/>
+<rect x="30" y="225" width="130" height="70" rx="12" fill="#464c5a"/>
+<text x="95" y="266" class="B">Query</text>
+<rect x="194" y="219" width="162" height="82" rx="18" class="R h k0"/>
+<rect x="200" y="225" width="150" height="70" rx="12" fill="#8250be"/>
+<text x="275" y="257" class="B">Planner</text>
+<text x="275" y="277" class="S">output_type=Plan</text>
+<rect x="394" y="54" width="162" height="72" rx="18" class="R h k1"/>
+<rect x="400" y="60" width="150" height="60" rx="12" fill="#ff7a00"/>
+<text x="475" y="87" class="B">Search agent 1</text>
+<text x="475" y="107" class="S">WebSearchTool</text>
+<rect x="394" y="139" width="162" height="72" rx="18" class="R h k1"/>
+<rect x="400" y="145" width="150" height="60" rx="12" fill="#ff7a00"/>
+<text x="475" y="172" class="B">Search agent 2</text>
+<text x="475" y="192" class="S">WebSearchTool</text>
+<rect x="394" y="224" width="162" height="72" rx="18" class="R h k1"/>
+<rect x="400" y="230" width="150" height="60" rx="12" fill="#ff7a00"/>
+<text x="475" y="257" class="B">Search agent 3</text>
+<text x="475" y="277" class="S">WebSearchTool</text>
+<rect x="394" y="309" width="162" height="72" rx="18" class="R h k1"/>
+<rect x="400" y="315" width="150" height="60" rx="12" fill="#ff7a00"/>
+<text x="475" y="342" class="B">Search agent 4</text>
+<text x="475" y="362" class="S">WebSearchTool</text>
+<rect x="394" y="394" width="162" height="72" rx="18" class="R h k1"/>
+<rect x="400" y="400" width="150" height="60" rx="12" fill="#ff7a00"/>
+<text x="475" y="427" class="B">Search agent 5</text>
+<text x="475" y="447" class="S">WebSearchTool</text>
+<rect x="594" y="219" width="162" height="82" rx="18" class="R h k2"/>
+<rect x="594" y="219" width="162" height="82" rx="18" class="R h k4"/>
+<rect x="600" y="225" width="150" height="70" rx="12" fill="#2d80b4"/>
+<text x="675" y="257" class="B">Writer</text>
+<text x="675" y="277" class="S">ReportData</text>
+<rect x="784" y="219" width="152" height="82" rx="18" class="R h k3"/>
+<rect x="790" y="225" width="140" height="70" rx="12" fill="#2ea05a"/>
+<text x="860" y="257" class="B">Emailer</text>
+<text x="860" y="277" class="S">send_email</text>
+<g class="h k5"><animateMotion dur="8.62s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.151;0.251;1"><mpath href="#p0"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="169" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">&quot;AI agent frameworks&quot;</text></g>
+<g class="h k6"><animateMotion dur="8.62s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.285;0.385;1"><mpath href="#p1"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k6"><animateMotion dur="8.62s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.285;0.385;1"><mpath href="#p3"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k6"><animateMotion dur="8.62s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.285;0.385;1"><mpath href="#p5"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k6"><animateMotion dur="8.62s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.285;0.385;1"><mpath href="#p7"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k6"><animateMotion dur="8.62s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.285;0.385;1"><mpath href="#p9"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k7"><animateMotion dur="8.62s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.419;0.519;1"><mpath href="#p2"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k7"><animateMotion dur="8.62s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.419;0.519;1"><mpath href="#p4"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k7"><animateMotion dur="8.62s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.419;0.519;1"><mpath href="#p6"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k7"><animateMotion dur="8.62s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.419;0.519;1"><mpath href="#p8"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k7"><animateMotion dur="8.62s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.419;0.519;1"><mpath href="#p10"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k8"><animateMotion dur="8.62s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.657;0.758;1"><mpath href="#p11"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="58" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">report</text></g>
+<rect x="20" y="478" width="920" height="46" rx="10" fill="#282c36"/>
+<text x="480" y="507" class="C h k9">4 agents, each with ONE job. Python code calls Runner.run() for each step</text>
+<text x="480" y="507" class="C h k0">1. Planner returns a STRUCTURED OUTPUT: a list of 5 searches (Pydantic)</text>
+<text x="480" y="507" class="C h k1">2. asyncio.gather → 5 searches run in PARALLEL</text>
+<text x="480" y="507" class="C h k2">3. 5 short summaries go to the Writer</text>
+<text x="480" y="507" class="C h k4">Writer returns ReportData: short_summary, markdown_report, follow_up_questions</text>
+<text x="480" y="507" class="C h k3">4. Emailer turns the report into a nice HTML email and sends it</text>
+<text x="480" y="507" class="C h k10">My memory trick: P-S-W-E = &quot;Plan, Search, Write, Email&quot;</text>
+</svg>

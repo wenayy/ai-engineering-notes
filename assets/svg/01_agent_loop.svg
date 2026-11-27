@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"><style>text{fill:#e6e8ee}.T{font-size:22px;font-weight:700}.B{font-size:16px;font-weight:700;text-anchor:middle}.S{font-size:12px;text-anchor:middle}.L{font-size:13px;fill:#8c92a0;text-anchor:middle;paint-order:stroke;stroke:#111318;stroke-width:5px}.C{font-size:17px;text-anchor:middle}.N{font-size:15px;fill:#8c92a0;text-anchor:end}.K{font-size:13px;font-weight:700;fill:#ecad0a}.E{fill:none;stroke:#6e7482;stroke-width:2px;marker-end:url(#a)}.EY{fill:none;stroke:#ecad0a;stroke-width:4px;marker-end:url(#b)}.R{fill:none;stroke:#ecad0a;stroke-width:3px}.h{opacity:0;animation:13.34s infinite step-end}.k0{animation-name:k0}@keyframes k0{0%{opacity:0}10.49%{opacity:1}19.15%{opacity:0}}.k1{animation-name:k1}@keyframes k1{0%{opacity:0}77.85%{opacity:1}86.51%{opacity:0}}.k2{animation-name:k2}@keyframes k2{0%{opacity:0}19.15%{opacity:1}27.81%{opacity:0}}.k3{animation-name:k3}@keyframes k3{0%{opacity:0}60.53%{opacity:1}69.19%{opacity:0}}.k4{animation-name:k4}@keyframes k4{0%{opacity:0}34.56%{opacity:1}43.22%{opacity:0}}.k5{animation-name:k5}@keyframes k5{0%{opacity:0}69.19%{opacity:1}77.85%{opacity:0}}.k6{animation-name:k6}@keyframes k6{0%{opacity:0}43.22%{opacity:1}51.87%{opacity:0}}.k7{animation-name:k7}@keyframes k7{0%{opacity:0}51.87%{opacity:1}60.53%{opacity:0}}.k8{animation-name:k8}@keyframes k8{0%{opacity:0}27.81%{opacity:1}34.56%{opacity:0}}.k9{animation-name:k9}@keyframes k9{0%{opacity:0}10.49%{opacity:1}17.86%{opacity:0}}.k10{animation-name:k10}@keyframes k10{0%{opacity:0}19.15%{opacity:1}26.51%{opacity:0}}.k11{animation-name:k11}@keyframes k11{0%{opacity:0}34.56%{opacity:1}41.92%{opacity:0}}.k12{animation-name:k12}@keyframes k12{0%{opacity:0}43.22%{opacity:1}50.58%{opacity:0}}.k13{animation-name:k13}@keyframes k13{0%{opacity:0}51.87%{opacity:1}59.24%{opacity:0}}.k14{animation-name:k14}@keyframes k14{0%{opacity:0}60.53%{opacity:1}67.89%{opacity:0}}.k15{animation-name:k15}@keyframes k15{0%{opacity:0}69.19%{opacity:1}76.55%{opacity:0}}.k16{animation-name:k16}@keyframes k16{0%{opacity:0}77.85%{opacity:1}85.21%{opacity:0}}.k17{animation-name:k17}@keyframes k17{0%{opacity:1}10.49%{opacity:0}}.k18{animation-name:k18}@keyframes k18{0%{opacity:0}86.51%{opacity:1}100%{opacity:1}}.k19{animation-name:k19}@keyframes k19{0%{opacity:0}19.15%{opacity:1}34.56%{opacity:0}}.k20{animation-name:k20}@keyframes k20{0%{opacity:0}69.19%{opacity:1}86.51%{opacity:0}}</style><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6e7482"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#ecad0a"/></marker></defs><rect width="960" height="540" fill="#111318"/>
+<text x="24" y="40" class="T">The Agent Loop (Week 1, hand-built)</text>
+<path id="p0" d="M210 237Q297 225 360 234" class="E"/>
+<path d="M210 237Q297 225 360 234" class="EY h k0"/>
+<path id="p1" d="M360 265Q297 275 210 262" class="E"/>
+<path d="M360 265Q297 275 210 262" class="EY h k1"/>
+<path id="p2" d="M577 195Q638 163 730 149" class="E"/>
+<path d="M577 195Q638 163 730 149" class="EY h k2"/>
+<path d="M577 195Q638 163 730 149" class="EY h k3"/>
+<path id="p3" d="M737 180Q656 221 580 232" class="E"/>
+<path d="M737 180Q656 221 580 232" class="EY h k4"/>
+<path d="M737 180Q656 221 580 232" class="EY h k5"/>
+<path id="p4" d="M580 267Q656 278 737 320" class="E"/>
+<path d="M580 267Q656 278 737 320" class="EY h k6"/>
+<path id="p5" d="M730 350Q638 336 577 305" class="E"/>
+<path d="M730 350Q638 336 577 305" class="EY h k7"/>
+<rect x="34" y="204" width="182" height="92" rx="18" class="R h k1"/>
+<rect x="40" y="210" width="170" height="80" rx="12" fill="#464c5a"/>
+<text x="125" y="247" class="B">User</text>
+<text x="125" y="267" class="S">types a message</text>
+<rect x="354" y="189" width="232" height="122" rx="18" class="R h k4"/>
+<rect x="354" y="189" width="232" height="122" rx="18" class="R h k7"/>
+<rect x="354" y="189" width="232" height="122" rx="18" class="R h k5"/>
+<rect x="360" y="195" width="220" height="110" rx="12" fill="#8250be"/>
+<text x="470" y="247" class="B">Your code</text>
+<text x="470" y="267" class="S">while tool_calls: ...</text>
+<rect x="724" y="84" width="202" height="102" rx="18" class="R h k2"/>
+<rect x="724" y="84" width="202" height="102" rx="18" class="R h k8"/>
+<rect x="724" y="84" width="202" height="102" rx="18" class="R h k3"/>
+<rect x="730" y="90" width="190" height="90" rx="12" fill="#ff7a00"/>
+<text x="825" y="132" class="B">LLM</text>
+<text x="825" y="152" class="S">gpt-5.4-mini</text>
+<rect x="724" y="314" width="202" height="102" rx="18" class="R h k6"/>
+<rect x="730" y="320" width="190" height="90" rx="12" fill="#2ea05a"/>
+<text x="825" y="362" class="B">Tool</text>
+<text x="825" y="382" class="S">python function</text>
+<g class="h k9"><animateMotion dur="13.34s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.105;0.170;1"><mpath href="#p0"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="66" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">message</text></g>
+<g class="h k10"><animateMotion dur="13.34s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.192;0.256;1"><mpath href="#p2"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="132" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">messages + tools</text></g>
+<g class="h k11"><animateMotion dur="13.34s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.346;0.411;1"><mpath href="#p3"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="88" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">tool_calls</text></g>
+<g class="h k12"><animateMotion dur="13.34s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.432;0.497;1"><mpath href="#p4"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="206" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">record_user_details(email)</text></g>
+<g class="h k13"><animateMotion dur="13.34s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.519;0.584;1"><mpath href="#p5"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="44" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">&quot;OK&quot;</text></g>
+<g class="h k14"><animateMotion dur="13.34s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.605;0.670;1"><mpath href="#p2"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="169" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">history + tool result</text></g>
+<g class="h k15"><animateMotion dur="13.34s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.692;0.757;1"><mpath href="#p3"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="44" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">stop</text></g>
+<g class="h k16"><animateMotion dur="13.34s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.778;0.843;1"><mpath href="#p1"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="103" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">final answer</text></g>
+<rect x="20" y="478" width="920" height="46" rx="10" fill="#282c36"/>
+<text x="480" y="507" class="C h k17">An agent = an LLM that runs in a loop and can use tools</text>
+<text x="480" y="507" class="C h k0">1. The user sends a message</text>
+<text x="480" y="507" class="C h k2">2. Send the WHOLE history + the tool list (JSON) to the LLM</text>
+<text x="480" y="507" class="C h k8">2. The LLM decides: answer now, or ask for a tool?</text>
+<text x="480" y="507" class="C h k4">3. finish_reason == &quot;tool_calls&quot; — the LLM ASKS, it does not run anything</text>
+<text x="480" y="507" class="C h k6">4. YOUR code runs the function (the big IF / globals() lookup)</text>
+<text x="480" y="507" class="C h k7">5. Result goes back as a message with role: &quot;tool&quot;</text>
+<text x="480" y="507" class="C h k3">6. Call the LLM again — loop repeats while it wants tools</text>
+<text x="480" y="507" class="C h k5">7. finish_reason == &quot;stop&quot; — loop ends</text>
+<text x="480" y="507" class="C h k1">7. The final answer goes back to the user</text>
+<text x="480" y="507" class="C h k18">My memory trick: ASK → RUN → TELL → REPEAT  (LLM asks, code runs, tell the LLM, repeat)</text>
+<text x="936" y="38" class="N h k0">1/7</text>
+<text x="936" y="38" class="N h k19">2/7</text>
+<text x="936" y="38" class="N h k4">3/7</text>
+<text x="936" y="38" class="N h k6">4/7</text>
+<text x="936" y="38" class="N h k7">5/7</text>
+<text x="936" y="38" class="N h k3">6/7</text>
+<text x="936" y="38" class="N h k20">7/7</text>
+</svg>

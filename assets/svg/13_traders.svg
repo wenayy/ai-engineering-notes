@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"><style>text{fill:#e6e8ee}.T{font-size:22px;font-weight:700}.B{font-size:16px;font-weight:700;text-anchor:middle}.S{font-size:12px;text-anchor:middle}.L{font-size:13px;fill:#8c92a0;text-anchor:middle;paint-order:stroke;stroke:#111318;stroke-width:5px}.C{font-size:17px;text-anchor:middle}.N{font-size:15px;fill:#8c92a0;text-anchor:end}.K{font-size:13px;font-weight:700;fill:#ecad0a}.E{fill:none;stroke:#6e7482;stroke-width:2px;marker-end:url(#a)}.EY{fill:none;stroke:#ecad0a;stroke-width:4px;marker-end:url(#b)}.R{fill:none;stroke:#ecad0a;stroke-width:3px}.h{opacity:0;animation:10.23s infinite step-end}.k0{animation-name:k0}@keyframes k0{0%{opacity:0}12.71%{opacity:1}24.00%{opacity:0}}.k1{animation-name:k1}@keyframes k1{0%{opacity:0}24.00%{opacity:1}35.29%{opacity:0}}.k2{animation-name:k2}@keyframes k2{0%{opacity:0}46.58%{opacity:1}57.87%{opacity:0}}.k3{animation-name:k3}@keyframes k3{0%{opacity:0}35.29%{opacity:1}46.58%{opacity:0}}.k4{animation-name:k4}@keyframes k4{0%{opacity:0}57.87%{opacity:1}69.16%{opacity:0}}.k5{animation-name:k5}@keyframes k5{0%{opacity:0}69.16%{opacity:1}80.45%{opacity:0}}.k6{animation-name:k6}@keyframes k6{0%{opacity:0}12.71%{opacity:1}22.31%{opacity:0}}.k7{animation-name:k7}@keyframes k7{0%{opacity:0}24.00%{opacity:1}33.60%{opacity:0}}.k8{animation-name:k8}@keyframes k8{0%{opacity:0}35.29%{opacity:1}44.89%{opacity:0}}.k9{animation-name:k9}@keyframes k9{0%{opacity:0}46.58%{opacity:1}56.18%{opacity:0}}.k10{animation-name:k10}@keyframes k10{0%{opacity:0}57.87%{opacity:1}67.47%{opacity:0}}.k11{animation-name:k11}@keyframes k11{0%{opacity:0}69.16%{opacity:1}78.76%{opacity:0}}.k12{animation-name:k12}@keyframes k12{0%{opacity:1}12.71%{opacity:0}}.k13{animation-name:k13}@keyframes k13{0%{opacity:0}35.29%{opacity:1}57.87%{opacity:0}}.k14{animation-name:k14}@keyframes k14{0%{opacity:0}80.45%{opacity:1}100%{opacity:1}}</style><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6e7482"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#ecad0a"/></marker></defs><rect width="960" height="560" fill="#111318"/>
+<text x="24" y="40" class="T">Week 6 capstone: Autonomous Traders — the feedback loop</text>
+<path id="p0" d="M480 110Q480 152 480 190" class="E"/>
+<path d="M480 110Q480 152 480 190" class="EY h k0"/>
+<path id="p1" d="M600 209Q652 200 720 211" class="E"/>
+<path d="M600 209Q652 200 720 211" class="EY h k1"/>
+<text x="656" y="191" class="L">research</text>
+<path id="p2" d="M720 248Q652 260 600 250" class="E"/>
+<path d="M720 248Q652 260 600 250" class="EY h k2"/>
+<path id="p3" d="M825 270Q825 317 825 370" class="E"/>
+<path d="M825 270Q825 317 825 370" class="EY h k3"/>
+<path id="p4" d="M360 251Q315 260 260 250" class="E"/>
+<path d="M360 251Q315 260 260 250" class="EY h k4"/>
+<text x="312" y="241" class="L">trade</text>
+<path id="p5" d="M260 210Q315 200 360 208" class="E"/>
+<path d="M260 210Q315 200 360 208" class="EY h k5"/>
+<text x="312" y="191" class="L">P&amp;L</text>
+<path id="p6" d="M404 270Q314 317 216 370" class="E"/>
+<path id="p7" d="M480 270Q480 327 480 390" class="E" stroke-dasharray="6 6"/>
+<text x="480" y="315" class="L">traces</text>
+<rect x="360" y="40" width="240" height="70" rx="12" fill="#464c5a"/>
+<text x="480" y="72" class="B">Trading floor</text>
+<text x="480" y="92" class="S">every N minutes, ×4 traders</text>
+<rect x="354" y="184" width="252" height="92" rx="18" class="R h k0"/>
+<rect x="354" y="184" width="252" height="92" rx="18" class="R h k2"/>
+<rect x="354" y="184" width="252" height="92" rx="18" class="R h k5"/>
+<rect x="360" y="190" width="240" height="80" rx="12" fill="#ff7a00"/>
+<text x="480" y="227" class="B">Trader agent</text>
+<text x="480" y="247" class="S">strategy + account in prompt</text>
+<rect x="714" y="184" width="222" height="92" rx="18" class="R h k1"/>
+<rect x="720" y="190" width="210" height="80" rx="12" fill="#8250be"/>
+<text x="825" y="227" class="B">Researcher</text>
+<text x="825" y="247" class="S">agent .as_tool()</text>
+<rect x="34" y="184" width="232" height="92" rx="18" class="R h k4"/>
+<rect x="40" y="190" width="220" height="80" rx="12" fill="#2ea05a"/>
+<text x="150" y="227" class="B">Accounts MCP</text>
+<text x="150" y="247" class="S">buy / sell / change_strategy</text>
+<rect x="40" y="370" width="220" height="70" rx="12" fill="#2d80b4"/>
+<text x="150" y="402" class="B">Market MCP</text>
+<text x="150" y="422" class="S">share prices</text>
+<rect x="714" y="364" width="222" height="82" rx="18" class="R h k3"/>
+<rect x="720" y="370" width="210" height="70" rx="12" fill="#149696"/>
+<text x="825" y="402" class="B">Fetch • Tavily • Memory</text>
+<text x="825" y="422" class="S">researcher&#x27;s MCP servers</text>
+<rect x="360" y="390" width="240" height="70" rx="12" fill="#ecad0a"/>
+<text x="480" y="422" class="B">Dashboard</text>
+<text x="480" y="442" class="S">LogTracer → DB → UI</text>
+<g class="h k6"><animateMotion dur="10.23s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.127;0.212;1"><mpath href="#p0"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="51" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">run()</text></g>
+<g class="h k7"><animateMotion dur="10.23s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.240;0.325;1"><mpath href="#p1"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="110" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">news on AMZN?</text></g>
+<g class="h k8"><animateMotion dur="10.23s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.353;0.438;1"><mpath href="#p3"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/></g>
+<g class="h k9"><animateMotion dur="10.23s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.466;0.550;1"><mpath href="#p2"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="73" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">findings</text></g>
+<g class="h k10"><animateMotion dur="10.23s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.579;0.663;1"><mpath href="#p4"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="88" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">buy_shares</text></g>
+<g class="h k11"><animateMotion dur="10.23s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.692;0.776;1"><mpath href="#p5"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="66" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">results</text></g>
+<rect x="20" y="498" width="920" height="46" rx="10" fill="#282c36"/>
+<text x="480" y="527" class="C h k12">4 traders (Warren, George, Ray, Cathie) each with their own strategy</text>
+<text x="480" y="527" class="C h k0">asyncio.gather(*[trader.run() ...]) then sleep — on a timer</text>
+<text x="480" y="527" class="C h k1">Trader stays in control: Researcher is a TOOL (boomerang), not a handoff</text>
+<text x="480" y="527" class="C h k13">Researcher searches, fetches pages, remembers facts in its knowledge graph</text>
+<text x="480" y="527" class="C h k4">Trader trades through YOUR Accounts MCP server</text>
+<text x="480" y="527" class="C h k5">Instructions say: review past trades → may call change_strategy()</text>
+<text x="480" y="527" class="C h k14">Real-world results feed back into the instructions = an agent that improves itself</text>
+</svg>

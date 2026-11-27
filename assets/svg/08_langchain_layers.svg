@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"><style>text{fill:#e6e8ee}.T{font-size:22px;font-weight:700}.B{font-size:16px;font-weight:700;text-anchor:middle}.S{font-size:12px;text-anchor:middle}.L{font-size:13px;fill:#8c92a0;text-anchor:middle;paint-order:stroke;stroke:#111318;stroke-width:5px}.C{font-size:17px;text-anchor:middle}.N{font-size:15px;fill:#8c92a0;text-anchor:end}.K{font-size:13px;font-weight:700;fill:#ecad0a}.E{fill:none;stroke:#6e7482;stroke-width:2px;marker-end:url(#a)}.EY{fill:none;stroke:#ecad0a;stroke-width:4px;marker-end:url(#b)}.R{fill:none;stroke:#ecad0a;stroke-width:3px}.h{opacity:0;animation:1.00s infinite step-end}</style><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6e7482"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#ecad0a"/></marker></defs><rect width="960" height="560" fill="#111318"/>
+<text x="24" y="40" class="T">Week 4: The 4 layers (control ↔ convenience)</text>
+<rect x="90" y="80" width="700" height="75" rx="12" fill="#8250be"/>
+<text x="440" y="114" class="B">4. Harness — deepagents: create_deep_agent()</text>
+<text x="440" y="134" class="S">planning todo • filesystem • sub-agents • skills</text>
+<rect x="115" y="175" width="650" height="75" rx="12" fill="#ff7a00"/>
+<text x="440" y="210" class="B">3. Agent — langchain: create_agent()</text>
+<text x="440" y="230" class="S">model + tools + prompt + middleware</text>
+<rect x="140" y="270" width="600" height="75" rx="12" fill="#2d80b4"/>
+<text x="440" y="304" class="B">2. Orchestration — langgraph: StateGraph</text>
+<text x="440" y="324" class="S">nodes • edges • state • checkpoints</text>
+<rect x="165" y="365" width="550" height="75" rx="12" fill="#2ea05a"/>
+<text x="440" y="400" class="B">1. Building blocks — langchain-core</text>
+<text x="440" y="420" class="S">ChatOpenAI • @tool • messages • with_structured_output</text>
+<rect x="20" y="498" width="920" height="46" rx="10" fill="#282c36"/>
+<text x="480" y="527" class="C">Each layer is BUILT ON the one below: create_agent() returns a LangGraph graph</text>
+<text x="840" y="109" font-size="14" font-weight="700" fill="#ecad0a">more</text>
+<text x="822" y="127" font-size="14" font-weight="700" fill="#ecad0a">convenience</text>
+<text x="840" y="434" font-size="14" font-weight="700" fill="#149696">more</text>
+<text x="838" y="452" font-size="14" font-weight="700" fill="#149696">control</text>
+</svg>

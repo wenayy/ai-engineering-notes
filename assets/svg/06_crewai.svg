@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"><style>text{fill:#e6e8ee}.T{font-size:22px;font-weight:700}.B{font-size:16px;font-weight:700;text-anchor:middle}.S{font-size:12px;text-anchor:middle}.L{font-size:13px;fill:#8c92a0;text-anchor:middle;paint-order:stroke;stroke:#111318;stroke-width:5px}.C{font-size:17px;text-anchor:middle}.N{font-size:15px;fill:#8c92a0;text-anchor:end}.K{font-size:13px;font-weight:700;fill:#ecad0a}.E{fill:none;stroke:#6e7482;stroke-width:2px;marker-end:url(#a)}.EY{fill:none;stroke:#ecad0a;stroke-width:4px;marker-end:url(#b)}.R{fill:none;stroke:#ecad0a;stroke-width:3px}.h{opacity:0;animation:10.42s infinite step-end}.k0{animation-name:k0}@keyframes k0{0%{opacity:0}38.92%{opacity:1}50.00%{opacity:0}}.k1{animation-name:k1}@keyframes k1{0%{opacity:0}50.00%{opacity:1}61.08%{opacity:0}}.k2{animation-name:k2}@keyframes k2{0%{opacity:0}70.68%{opacity:1}81.77%{opacity:0}}.k3{animation-name:k3}@keyframes k3{0%{opacity:0}27.83%{opacity:1}38.92%{opacity:0}}.k4{animation-name:k4}@keyframes k4{0%{opacity:0}14.40%{opacity:1}27.83%{opacity:0}}.k5{animation-name:k5}@keyframes k5{0%{opacity:0}61.08%{opacity:1}70.68%{opacity:0}}.k6{animation-name:k6}@keyframes k6{0%{opacity:0}27.83%{opacity:1}37.26%{opacity:0}}.k7{animation-name:k7}@keyframes k7{0%{opacity:0}38.92%{opacity:1}48.34%{opacity:0}}.k8{animation-name:k8}@keyframes k8{0%{opacity:0}50.00%{opacity:1}59.42%{opacity:0}}.k9{animation-name:k9}@keyframes k9{0%{opacity:0}70.68%{opacity:1}80.11%{opacity:0}}.k10{animation-name:k10}@keyframes k10{0%{opacity:1}14.40%{opacity:0}}.k11{animation-name:k11}@keyframes k11{0%{opacity:0}81.77%{opacity:1}100%{opacity:1}}</style><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6e7482"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#ecad0a"/></marker></defs><rect width="960" height="540" fill="#111318"/>
+<text x="24" y="40" class="T">Week 3: CrewAI — Agents + Tasks = Crew</text>
+<path id="p0" d="M130 150Q130 225 130 300" class="E"/>
+<path id="p1" d="M130 260Q130 280 130 300" class="E"/>
+<path id="p2" d="M415 180Q415 240 415 300" class="E"/>
+<path d="M415 180Q415 240 415 300" class="EY h k0"/>
+<text x="415" y="226" class="L">context</text>
+<path id="p3" d="M500 335Q545 335 600 335" class="E"/>
+<path d="M500 335Q545 335 600 335" class="EY h k1"/>
+<path id="p4" d="M600 144Q551 154 500 151" class="E" stroke-dasharray="6 6"/>
+<path d="M600 144Q551 154 500 151" class="EY h k2"/>
+<text x="551" y="137" class="L">delegates</text>
+<path id="p5" d="M618 160Q531 206 446 300" class="E" stroke-dasharray="6 6"/>
+<path id="p6" d="M800 216Q643 170 500 154" class="E"/>
+<path d="M800 216Q643 170 500 154" class="EY h k3"/>
+<rect x="24" y="74" width="212" height="82" rx="18" class="R h k4"/>
+<rect x="30" y="80" width="200" height="70" rx="12" fill="#464c5a"/>
+<text x="130" y="112" class="B">agents.yaml</text>
+<text x="130" y="132" class="S">role • goal • backstory • llm</text>
+<rect x="24" y="184" width="212" height="82" rx="18" class="R h k4"/>
+<rect x="30" y="190" width="200" height="70" rx="12" fill="#464c5a"/>
+<text x="130" y="222" class="B">tasks.yaml</text>
+<text x="130" y="242" class="S">description • expected_output</text>
+<rect x="30" y="300" width="200" height="70" rx="12" fill="#464c5a"/>
+<text x="130" y="332" class="B">crew.py</text>
+<text x="130" y="352" class="S">@CrewBase @agent @task @crew</text>
+<rect x="324" y="104" width="182" height="82" rx="18" class="R h k3"/>
+<rect x="324" y="104" width="182" height="82" rx="18" class="R h k2"/>
+<rect x="330" y="110" width="170" height="70" rx="12" fill="#ff7a00"/>
+<text x="415" y="142" class="B">research_task</text>
+<text x="415" y="162" class="S">agent: researcher</text>
+<rect x="324" y="294" width="182" height="82" rx="18" class="R h k0"/>
+<rect x="330" y="300" width="170" height="70" rx="12" fill="#ff7a00"/>
+<text x="415" y="332" class="B">analysis_task</text>
+<text x="415" y="352" class="S">agent: analyst</text>
+<rect x="594" y="294" width="162" height="82" rx="18" class="R h k1"/>
+<rect x="600" y="300" width="150" height="70" rx="12" fill="#2ea05a"/>
+<text x="675" y="332" class="B">report.md</text>
+<text x="675" y="352" class="S">output_file</text>
+<rect x="594" y="84" width="182" height="82" rx="18" class="R h k5"/>
+<rect x="600" y="90" width="170" height="70" rx="12" fill="#8250be"/>
+<text x="685" y="122" class="B">Manager</text>
+<text x="685" y="142" class="S">hierarchical only</text>
+<rect x="800" y="200" width="130" height="70" rx="12" fill="#2d80b4"/>
+<text x="865" y="232" class="B">kickoff()</text>
+<text x="865" y="252" class="S">inputs={company}</text>
+<g class="h k6"><animateMotion dur="10.42s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.278;0.361;1"><mpath href="#p6"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="110" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">company=Tesla</text></g>
+<g class="h k7"><animateMotion dur="10.42s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.389;0.472;1"><mpath href="#p2"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="118" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">research notes</text></g>
+<g class="h k8"><animateMotion dur="10.42s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.500;0.583;1"><mpath href="#p3"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="73" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">markdown</text></g>
+<g class="h k9"><animateMotion dur="10.42s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.707;0.790;1"><mpath href="#p4"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="73" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">delegate</text></g>
+<rect x="20" y="478" width="920" height="46" rx="10" fill="#282c36"/>
+<text x="480" y="507" class="C h k10">Prompts/config live in YAML; crew.py wires agents + tasks into a Crew</text>
+<text x="480" y="507" class="C h k4">{company} placeholders in YAML get filled from kickoff(inputs=...)</text>
+<text x="480" y="507" class="C h k3">Process.sequential: tasks run in order, top to bottom</text>
+<text x="480" y="507" class="C h k0">context: [research_task] → the output of task 1 is given to task 2</text>
+<text x="480" y="507" class="C h k1">Last task writes output_file (output_pydantic gives structured output)</text>
+<text x="480" y="507" class="C h k5">Process.hierarchical: a Manager agent (allow_delegation=True) decides who does what</text>
+<text x="480" y="507" class="C h k2">Stock Picker crew uses hierarchical + memory=True</text>
+<text x="480" y="507" class="C h k11">My memory trick: R-G-B = Role, Goal, Backstory (an agent&#x27;s &quot;colour&quot;)  •  D-E = Description, Expected output</text>
+</svg>

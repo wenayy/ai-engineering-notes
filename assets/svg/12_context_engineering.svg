@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"><style>text{fill:#e6e8ee}.T{font-size:22px;font-weight:700}.B{font-size:16px;font-weight:700;text-anchor:middle}.S{font-size:12px;text-anchor:middle}.L{font-size:13px;fill:#8c92a0;text-anchor:middle;paint-order:stroke;stroke:#111318;stroke-width:5px}.C{font-size:17px;text-anchor:middle}.N{font-size:15px;fill:#8c92a0;text-anchor:end}.K{font-size:13px;font-weight:700;fill:#ecad0a}.E{fill:none;stroke:#6e7482;stroke-width:2px;marker-end:url(#a)}.EY{fill:none;stroke:#ecad0a;stroke-width:4px;marker-end:url(#b)}.R{fill:none;stroke:#ecad0a;stroke-width:3px}.h{opacity:0;animation:1.00s infinite step-end}</style><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6e7482"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#ecad0a"/></marker></defs><rect width="960" height="540" fill="#111318"/>
+<text x="24" y="40" class="T">Week 6: Context Engineering — what goes INTO the context window</text>
+<path id="p0" d="M261 160Q322 185 370 204" class="E"/>
+<path id="p1" d="M698 160Q637 185 590 204" class="E"/>
+<path id="p2" d="M261 340Q322 315 370 295" class="E"/>
+<path id="p3" d="M698 340Q637 315 590 295" class="E"/>
+<rect x="370" y="200" width="220" height="100" rx="12" fill="#ff7a00"/>
+<text x="480" y="247" class="B">Agent</text>
+<text x="480" y="267" class="S">the right info, at the right time</text>
+<rect x="40" y="80" width="250" height="80" rx="12" fill="#8250be"/>
+<text x="165" y="117" class="B">1. Long-term memory</text>
+<text x="165" y="137" class="S">server-memory: knowledge graph</text>
+<rect x="670" y="80" width="250" height="80" rx="12" fill="#2d80b4"/>
+<text x="795" y="117" class="B">2. Web search</text>
+<text x="795" y="137" class="S">tavily-mcp (tool_filter)</text>
+<rect x="40" y="340" width="250" height="80" rx="12" fill="#149696"/>
+<text x="165" y="377" class="B">3. Agentic RAG</text>
+<text x="165" y="397" class="S">mcp-server-qdrant: store / find</text>
+<rect x="670" y="340" width="250" height="80" rx="12" fill="#2ea05a"/>
+<text x="795" y="377" class="B">4. Integrations</text>
+<text x="795" y="397" class="S">Massive market data (or simulator)</text>
+<rect x="20" y="478" width="920" height="46" rx="10" fill="#282c36"/>
+<text x="480" y="507" class="C">Context engineering (in practice): choosing which context sources an agent needs, and wiring them in</text>
+</svg>

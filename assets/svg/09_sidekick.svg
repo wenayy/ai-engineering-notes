@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"><style>text{fill:#e6e8ee}.T{font-size:22px;font-weight:700}.B{font-size:16px;font-weight:700;text-anchor:middle}.S{font-size:12px;text-anchor:middle}.L{font-size:13px;fill:#8c92a0;text-anchor:middle;paint-order:stroke;stroke:#111318;stroke-width:5px}.C{font-size:17px;text-anchor:middle}.N{font-size:15px;fill:#8c92a0;text-anchor:end}.K{font-size:13px;font-weight:700;fill:#ecad0a}.E{fill:none;stroke:#6e7482;stroke-width:2px;marker-end:url(#a)}.EY{fill:none;stroke:#ecad0a;stroke-width:4px;marker-end:url(#b)}.R{fill:none;stroke:#ecad0a;stroke-width:3px}.h{opacity:0;animation:12.54s infinite step-end}.k0{animation-name:k0}@keyframes k0{0%{opacity:0}11.16%{opacity:1}20.37%{opacity:0}}.k1{animation-name:k1}@keyframes k1{0%{opacity:0}20.37%{opacity:1}29.59%{opacity:0}}.k2{animation-name:k2}@keyframes k2{0%{opacity:0}29.59%{opacity:1}38.80%{opacity:0}}.k3{animation-name:k3}@keyframes k3{0%{opacity:0}48.01%{opacity:1}57.22%{opacity:0}}.k4{animation-name:k4}@keyframes k4{0%{opacity:0}66.43%{opacity:1}75.64%{opacity:0}}.k5{animation-name:k5}@keyframes k5{0%{opacity:0}57.22%{opacity:1}66.43%{opacity:0}}.k6{animation-name:k6}@keyframes k6{0%{opacity:0}38.80%{opacity:1}48.01%{opacity:0}}.k7{animation-name:k7}@keyframes k7{0%{opacity:0}75.64%{opacity:1}84.85%{opacity:0}}.k8{animation-name:k8}@keyframes k8{0%{opacity:0}11.16%{opacity:1}19.00%{opacity:0}}.k9{animation-name:k9}@keyframes k9{0%{opacity:0}20.37%{opacity:1}28.21%{opacity:0}}.k10{animation-name:k10}@keyframes k10{0%{opacity:0}29.59%{opacity:1}37.42%{opacity:0}}.k11{animation-name:k11}@keyframes k11{0%{opacity:0}38.80%{opacity:1}46.63%{opacity:0}}.k12{animation-name:k12}@keyframes k12{0%{opacity:0}48.01%{opacity:1}55.84%{opacity:0}}.k13{animation-name:k13}@keyframes k13{0%{opacity:0}57.22%{opacity:1}65.05%{opacity:0}}.k14{animation-name:k14}@keyframes k14{0%{opacity:0}66.43%{opacity:1}74.26%{opacity:0}}.k15{animation-name:k15}@keyframes k15{0%{opacity:0}75.64%{opacity:1}83.47%{opacity:0}}.k16{animation-name:k16}@keyframes k16{0%{opacity:1}11.16%{opacity:0}}.k17{animation-name:k17}@keyframes k17{0%{opacity:0}20.37%{opacity:1}38.80%{opacity:0}}.k18{animation-name:k18}@keyframes k18{0%{opacity:0}57.22%{opacity:1}75.64%{opacity:0}}.k19{animation-name:k19}@keyframes k19{0%{opacity:0}84.85%{opacity:1}100%{opacity:1}}</style><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6e7482"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#ecad0a"/></marker></defs><rect width="960" height="540" fill="#111318"/>
+<text x="24" y="40" class="T">Week 4 project: Sidekick (worker + evaluator loop)</text>
+<path id="p0" d="M180 255Q250 255 290 255" class="E"/>
+<path d="M180 255Q250 255 290 255" class="EY h k0"/>
+<path id="p1" d="M420 310Q435 340 411 390" class="E"/>
+<path d="M420 310Q435 340 411 390" class="EY h k1"/>
+<path id="p2" d="M378 390Q354 340 369 310" class="E"/>
+<path d="M378 390Q354 340 369 310" class="EY h k2"/>
+<path id="p3" d="M500 228Q555 215 620 231" class="E"/>
+<path d="M500 228Q555 215 620 231" class="EY h k3"/>
+<path d="M500 228Q555 215 620 231" class="EY h k4"/>
+<text x="558" y="208" class="L">answer + tools used</text>
+<path id="p4" d="M620 278Q555 295 500 281" class="E"/>
+<path d="M620 278Q555 295 500 281" class="EY h k5"/>
+<text x="558" y="306" class="L">feedback, retry</text>
+<path id="p5" d="M470 200Q541 148 620 124" class="E" stroke-dasharray="6 6"/>
+<path d="M470 200Q541 148 620 124" class="EY h k6"/>
+<text x="543" y="141" class="L">pause</text>
+<path id="p6" d="M810 255Q801 255 835 255" class="E"/>
+<path d="M810 255Q801 255 835 255" class="EY h k7"/>
+<rect x="30" y="215" width="150" height="80" rx="12" fill="#464c5a"/>
+<text x="105" y="252" class="B">You</text>
+<text x="105" y="272" class="S">task + success criteria</text>
+<rect x="284" y="194" width="222" height="122" rx="18" class="R h k0"/>
+<rect x="284" y="194" width="222" height="122" rx="18" class="R h k2"/>
+<rect x="284" y="194" width="222" height="122" rx="18" class="R h k5"/>
+<rect x="290" y="200" width="210" height="110" rx="12" fill="#ff7a00"/>
+<text x="395" y="252" class="B">Worker</text>
+<text x="395" y="272" class="S">create_agent + middleware</text>
+<rect x="284" y="384" width="222" height="82" rx="18" class="R h k1"/>
+<rect x="290" y="390" width="210" height="70" rx="12" fill="#2ea05a"/>
+<text x="395" y="422" class="B">Tools</text>
+<text x="395" y="442" class="S">browser • files • search • push</text>
+<rect x="614" y="194" width="202" height="122" rx="18" class="R h k3"/>
+<rect x="614" y="194" width="202" height="122" rx="18" class="R h k4"/>
+<rect x="620" y="200" width="190" height="110" rx="12" fill="#d24646"/>
+<text x="715" y="252" class="B">Evaluator</text>
+<text x="715" y="272" class="S">structured output</text>
+<rect x="614" y="54" width="202" height="82" rx="18" class="R h k6"/>
+<rect x="620" y="60" width="190" height="70" rx="12" fill="#8250be"/>
+<text x="715" y="92" class="B">Human approval</text>
+<text x="715" y="112" class="S">HumanInTheLoop</text>
+<rect x="829" y="209" width="117" height="92" rx="18" class="R h k7"/>
+<rect x="835" y="215" width="105" height="80" rx="12" fill="#149696"/>
+<text x="888" y="252" class="B">Done ✓</text>
+<text x="888" y="272" class="S">shown to you</text>
+<g class="h k8"><animateMotion dur="12.54s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.112;0.181;1"><mpath href="#p0"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="44" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">task</text></g>
+<g class="h k9"><animateMotion dur="12.54s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.204;0.273;1"><mpath href="#p1"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="66" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">browser</text></g>
+<g class="h k10"><animateMotion dur="12.54s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.296;0.365;1"><mpath href="#p2"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="58" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">result</text></g>
+<g class="h k11"><animateMotion dur="12.54s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.388;0.457;1"><mpath href="#p5"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="51" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">push?</text></g>
+<g class="h k12"><animateMotion dur="12.54s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.480;0.549;1"><mpath href="#p3"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="58" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">answer</text></g>
+<g class="h k13"><animateMotion dur="12.54s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.572;0.641;1"><mpath href="#p4"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="66" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">not yet</text></g>
+<g class="h k14"><animateMotion dur="12.54s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.664;0.733;1"><mpath href="#p3"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="110" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">better answer</text></g>
+<g class="h k15"><animateMotion dur="12.54s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.756;0.825;1"><mpath href="#p6"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="66" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">success</text></g>
+<rect x="20" y="478" width="920" height="46" rx="10" fill="#282c36"/>
+<text x="480" y="507" class="C h k16">Your co-worker: give it a task AND a definition of success</text>
+<text x="480" y="507" class="C h k0">1. Worker (one create_agent) starts, writes a todo plan (TodoListMiddleware)</text>
+<text x="480" y="507" class="C h k17">2. It uses tools: Playwright browser (MCP), files, Serper search, Wikipedia</text>
+<text x="480" y="507" class="C h k6">Sensitive tool (push / need human for login) → pauses for YOUR approval</text>
+<text x="480" y="507" class="C h k3">3. Evaluator checks the answer against the success criteria</text>
+<text x="480" y="507" class="C h k18">Not met → feedback goes back, worker tries again (max 3 attempts)</text>
+<text x="480" y="507" class="C h k7">Met (or needs your input) → stop and show you</text>
+<text x="480" y="507" class="C h k19">My memory trick: W.E.T. — Worker does it, Evaluator checks, Try again</text>
+</svg>

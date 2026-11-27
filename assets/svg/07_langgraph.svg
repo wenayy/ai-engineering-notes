@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"><style>text{fill:#e6e8ee}.T{font-size:22px;font-weight:700}.B{font-size:16px;font-weight:700;text-anchor:middle}.S{font-size:12px;text-anchor:middle}.L{font-size:13px;fill:#8c92a0;text-anchor:middle;paint-order:stroke;stroke:#111318;stroke-width:5px}.C{font-size:17px;text-anchor:middle}.N{font-size:15px;fill:#8c92a0;text-anchor:end}.K{font-size:13px;font-weight:700;fill:#ecad0a}.E{fill:none;stroke:#6e7482;stroke-width:2px;marker-end:url(#a)}.EY{fill:none;stroke:#ecad0a;stroke-width:4px;marker-end:url(#b)}.R{fill:none;stroke:#ecad0a;stroke-width:3px}.h{opacity:0;animation:9.97s infinite step-end}.k0{animation-name:k0}@keyframes k0{0%{opacity:0}15.04%{opacity:1}26.62%{opacity:0}}.k1{animation-name:k1}@keyframes k1{0%{opacity:0}26.62%{opacity:1}38.20%{opacity:0}}.k2{animation-name:k2}@keyframes k2{0%{opacity:0}38.20%{opacity:1}49.77%{opacity:0}}.k3{animation-name:k3}@keyframes k3{0%{opacity:0}57.79%{opacity:1}69.37%{opacity:0}}.k4{animation-name:k4}@keyframes k4{0%{opacity:0}69.37%{opacity:1}80.95%{opacity:0}}.k5{animation-name:k5}@keyframes k5{0%{opacity:0}49.77%{opacity:1}57.79%{opacity:0}}.k6{animation-name:k6}@keyframes k6{0%{opacity:0}15.04%{opacity:1}24.88%{opacity:0}}.k7{animation-name:k7}@keyframes k7{0%{opacity:0}26.62%{opacity:1}36.46%{opacity:0}}.k8{animation-name:k8}@keyframes k8{0%{opacity:0}38.20%{opacity:1}48.04%{opacity:0}}.k9{animation-name:k9}@keyframes k9{0%{opacity:0}57.79%{opacity:1}67.64%{opacity:0}}.k10{animation-name:k10}@keyframes k10{0%{opacity:0}69.37%{opacity:1}79.22%{opacity:0}}.k11{animation-name:k11}@keyframes k11{0%{opacity:1}15.04%{opacity:0}}.k12{animation-name:k12}@keyframes k12{0%{opacity:0}80.95%{opacity:1}100%{opacity:1}}</style><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6e7482"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#ecad0a"/></marker></defs><rect width="960" height="560" fill="#111318"/>
+<text x="24" y="40" class="T">Week 4: LangGraph — nodes, edges, state</text>
+<path id="p0" d="M150 250Q205 250 230 250" class="E"/>
+<path d="M150 250Q205 250 230 250" class="EY h k0"/>
+<path id="p1" d="M333 290Q355 337 331 390" class="E"/>
+<path d="M333 290Q355 337 331 390" class="EY h k1"/>
+<text x="344" y="325" class="L">tools_condition</text>
+<path id="p2" d="M299 390Q275 337 296 290" class="E"/>
+<path d="M299 390Q275 337 296 290" class="EY h k2"/>
+<path id="p3" d="M400 250Q460 250 520 250" class="E"/>
+<path d="M400 250Q460 250 520 250" class="EY h k3"/>
+<text x="460" y="236" class="L">no tool → END</text>
+<path id="p4" d="M690 250Q722 250 780 250" class="E"/>
+<path d="M690 250Q722 250 780 250" class="EY h k4"/>
+<rect x="40" y="220" width="110" height="60" rx="12" fill="#464c5a"/>
+<text x="95" y="256" class="B">START</text>
+<rect x="224" y="204" width="182" height="92" rx="18" class="R h k0"/>
+<rect x="224" y="204" width="182" height="92" rx="18" class="R h k2"/>
+<rect x="230" y="210" width="170" height="80" rx="12" fill="#ff7a00"/>
+<text x="315" y="247" class="B">chatbot</text>
+<text x="315" y="267" class="S">llm_with_tools</text>
+<rect x="224" y="384" width="182" height="82" rx="18" class="R h k1"/>
+<rect x="230" y="390" width="170" height="70" rx="12" fill="#2ea05a"/>
+<text x="315" y="422" class="B">tools</text>
+<text x="315" y="442" class="S">ToolNode</text>
+<rect x="514" y="204" width="182" height="92" rx="18" class="R h k3"/>
+<rect x="520" y="210" width="170" height="80" rx="12" fill="#2d80b4"/>
+<text x="605" y="247" class="B">translator</text>
+<text x="605" y="267" class="S">writes &#x27;spanish&#x27;</text>
+<rect x="774" y="214" width="132" height="72" rx="18" class="R h k4"/>
+<rect x="780" y="220" width="120" height="60" rx="12" fill="#464c5a"/>
+<text x="840" y="256" class="B">END</text>
+<rect x="464" y="64" width="342" height="87" rx="18" class="R h k5"/>
+<rect x="470" y="70" width="330" height="75" rx="12" fill="#8250be"/>
+<text x="635" y="104" class="B">State (TypedDict)</text>
+<text x="635" y="124" class="S">messages: Annotated[list, add_messages]</text>
+<g class="h k6"><animateMotion dur="9.97s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.150;0.237;1"><mpath href="#p0"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="73" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">user msg</text></g>
+<g class="h k7"><animateMotion dur="9.97s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.266;0.353;1"><mpath href="#p1"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="88" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">tool_calls</text></g>
+<g class="h k8"><animateMotion dur="9.97s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.382;0.469;1"><mpath href="#p2"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="95" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">ToolMessage</text></g>
+<g class="h k9"><animateMotion dur="9.97s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.578;0.665;1"><mpath href="#p3"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="103" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">final answer</text></g>
+<g class="h k10"><animateMotion dur="9.97s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.694;0.781;1"><mpath href="#p4"/></animateMotion><circle r="9" fill="#ecad0a" stroke="#111318" stroke-width="2"/><rect x="12" y="-24" width="66" height="22" rx="6" fill="#3c320a"/><text x="19" y="-8" class="K">spanish</text></g>
+<rect x="20" y="498" width="920" height="46" rx="10" fill="#282c36"/>
+<text x="480" y="527" class="C h k11">A graph = Python functions (nodes) joined by edges. The State flows through.</text>
+<text x="480" y="527" class="C h k0">Super-step 1: chatbot node calls the LLM</text>
+<text x="480" y="527" class="C h k1">tools_condition: the LLM asked for a tool → go to ToolNode</text>
+<text x="480" y="527" class="C h k2">Edge back to chatbot — this cycle IS the agent loop</text>
+<text x="480" y="527" class="C h k5">Reducer add_messages = APPEND new messages (not overwrite)</text>
+<text x="480" y="527" class="C h k3">No tool needed → mapped to the translator node</text>
+<text x="480" y="527" class="C h k4">Plain fields (no reducer) are simply replaced</text>
+<text x="480" y="527" class="C h k12">Memory: compile(checkpointer=MemorySaver()) + thread_id → snapshot after every super-step (time travel!)</text>
+</svg>
