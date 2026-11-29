@@ -1,4 +1,4 @@
-import numpy as np, story_build as sb, story_specs as ss, sys
+import numpy as np, story_build as sb, prod_specs as ss, sys
 sb.tts = lambda text: np.zeros(int(len(text) * 0.06 * sb.SR), dtype=np.float32)
 import soundfile, json
 sb.sf.write = lambda *a, **k: None

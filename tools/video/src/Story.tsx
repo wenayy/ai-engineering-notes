@@ -195,7 +195,9 @@ const HookScene: React.FC<{ s: Scene; accent: string }> = ({ s, accent }) => {
 const StepsScene: React.FC<{ s: Scene; accent: string }> = ({ s, accent }) => {
   const f = useCurrentFrame();
   const items = s.items as any[];
-  const n = items.length, W = n === 3 ? 360 : n === 2 ? 500 : 640, gap = 36, x0 = (1280 - (n * W + (n - 1) * gap)) / 2;
+  const n = items.length, gap = n >= 4 ? 20 : 36;
+  const W = n === 1 ? 640 : n === 2 ? 500 : n === 3 ? 360 : Math.floor((1200 - (n - 1) * gap) / n);
+  const x0 = (1280 - (n * W + (n - 1) * gap)) / 2, small = n >= 4;
   return (
     <AbsoluteFill>
       <Heading text={s.heading} accent={accent} />
@@ -205,14 +207,14 @@ const StepsScene: React.FC<{ s: Scene; accent: string }> = ({ s, accent }) => {
         const c = col(it.color) || accent;
         return (
           <Pop key={i} at={it.atF} from={0.85} style={{ position: "absolute", left: x0 + i * (W + gap), top: 178, width: W }}>
-            <div style={{ opacity: dim, background: C.panel, border: `2px solid ${f >= it.atF && f < nextAt ? c : C.line}`, borderRadius: 22, padding: "26px 26px 24px", minHeight: 330 }}>
+            <div style={{ opacity: dim, background: C.panel, border: `2px solid ${f >= it.atF && f < nextAt ? c : C.line}`, borderRadius: 22, padding: small ? "20px 18px 18px" : "26px 26px 24px", minHeight: 330 }}>
               <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
                 <div style={{ width: 54, height: 54, borderRadius: 16, background: c, color: "#0d1017", fontFamily: FONT, fontWeight: 900, fontSize: 30, display: "flex", alignItems: "center", justifyContent: "center" }}>{i + 1}</div>
                 <Icon name={it.icon} size={58} color={c} />
               </div>
-              <div style={{ fontFamily: FONT, fontSize: 30, fontWeight: 800, color: C.text, marginTop: 20 }}>{it.title}</div>
-              <div style={{ fontFamily: FONT, fontSize: 21, color: C.muted, marginTop: 10, lineHeight: 1.35 }}>{it.text}</div>
-              {it.code && <div style={{ fontFamily: MONO, fontSize: 17, color: c, background: "#0d1017", borderRadius: 10, padding: "10px 12px", marginTop: 16, whiteSpace: "pre-wrap" }}>{it.code}</div>}
+              <div style={{ fontFamily: FONT, fontSize: small ? 25 : 30, fontWeight: 800, color: C.text, marginTop: 20 }}>{it.title}</div>
+              <div style={{ fontFamily: FONT, fontSize: small ? 18 : 21, color: C.muted, marginTop: 10, lineHeight: 1.35 }}>{it.text}</div>
+              {it.code && <div style={{ fontFamily: MONO, fontSize: small ? 13 : 17, color: c, background: "#0d1017", borderRadius: 10, padding: "10px 12px", marginTop: 16, whiteSpace: "pre-wrap", overflowWrap: "anywhere" }}>{it.code}</div>}
             </div>
           </Pop>
         );

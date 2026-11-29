@@ -24,7 +24,12 @@ SAY = [(r"\bUSB\b", "U S B"), (r"\bADK\b", "A D K"), (r"\bQA\b", "Q A"), (r"\bID
        (r"\bHugging Face\b", "Hugging Face"), (r"\bt-SNE\b", "T snee"), (r"\bAI\b", "A I"), (r"\bCrewAI\b", "Crew A I"),
        (r"\bLangGraph\b", "Lang Graph"), (r"\bAutoGen\b", "Auto Gen"), (r"\bYAML\b", "yamel"), (r"\bSQL\b", "sequel"),
        (r"\bk\b", "K"), (r"\$(\d+)\.(\d+)", r"\1 dollars \2"), (r"\$(\d+)", r"\1 dollars"), (r"(\d+)X\b", r"\1 times"),
-       (r"\bvs\b", "versus"), (r"\be\.g\.", "for example")]
+       (r"\bvs\b", "versus"), (r"\be\.g\.", "for example"),
+       (r"\bIAM\b", "I A M"), (r"\bAWS\b", "A W S"), (r"\bS3\b", "S 3"), (r"\bSQS\b", "S Q S"), (r"\bOIDC\b", "O I D C"),
+       (r"\bJWT\b", "J W T"), (r"\bECR\b", "E C R"), (r"\bARN\b", "A R N"), (r"\bGCP\b", "G C P"), (r"\bCI\b", "C I"),
+       (r"\bHTTPS\b", "H T T P S"), (r"\bAPIs\b", "A P Is"), (r"\bFastAPI\b", "Fast A P I"), (r"\bLiteLLM\b", "Lite L L M"),
+       (r"\bLangFuse\b", "Lang Fuse"), (r"\bAgentCore\b", "Agent Core"), (r"\bCloudFront\b", "Cloud Front"), (r"\bCloudWatch\b", "Cloud Watch"),
+       (r"\bDynamoDB\b", "Dynamo D B"), (r"\bSageMaker\b", "Sage Maker"), (r"\bPydantic\b", "Pie dantic"), (r"\bamd64\b", "A M D 64")]
 
 _k = None
 
@@ -182,6 +187,6 @@ def build(key, spec):
 
 if __name__ == "__main__":
     os.makedirs(PROPS, exist_ok=True)
-    from story_specs import VIDEOS
+    from prod_specs import VIDEOS   # includes every spec from story_specs
     for k in (sys.argv[1:] or VIDEOS):
         build(k, VIDEOS[k])
