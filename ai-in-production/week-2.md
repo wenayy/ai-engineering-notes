@@ -108,7 +108,7 @@ terraform init -input=false \
   -backend-config="encrypt=true"
 ```
    and `backend.tf` is just `terraform { backend "s3" {} }` (a *partial* config filled at init).
-3. **OIDC** (`github-oidc.tf`, applied once): provider `https://token.actions.githubusercontent.com`, audience `sts.amazonaws.com`; role `github-actions-twin-deploy` trusted only for `repo:<owner>/<repo>:*`. Details → [IAM deep dive §5](iam-deep-dive.md#5-oidc-github-actions-without-stored-keys).
+3. **OIDC** (`github-oidc.tf`, applied once): provider `https://token.actions.githubusercontent.com`, audience `sts.amazonaws.com`; role `github-actions-twin-deploy` trusted only for `repo:<owner>/<repo>:*`. Details → [IAM deep dive §5](iam-deep-dive.md#5-oidc-github-actions-without-stored-keys-).
 4. GitHub secrets: `AWS_ROLE_ARN`, `DEFAULT_AWS_REGION`, `AWS_ACCOUNT_ID`.
 5. `.github/workflows/deploy.yml` (simplified excerpt; the real file nests steps under `jobs:` and adds Python, uv, Node, outputs and a CloudFront invalidation):
 ```yaml

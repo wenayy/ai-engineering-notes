@@ -60,7 +60,7 @@ Why `IAMFullAccess` for a developer? Because Lambda, Terraform and AgentCore **c
 | Question | Policy type | Course examples |
 |---|---|---|
 | **"May I do this?"** | identity-based (attached to a user/role) | Lambda execution role → `bedrock:InvokeModel`, `s3:PutObject`, `rds-data:ExecuteStatement` |
-| **"May you call me?"** | resource-based (attached to the thing) | `aws_lambda_permission` (API Gateway → Lambda), S3 **bucket policy** (`PublicReadGetObject`), **ECR repository policy** (lambda.amazonaws.com may pull images), Function URL permission `principal = "*"` |
+| **"May you call me?"** | resource-based (attached to the thing) | `aws_lambda_permission` (API Gateway → Lambda), S3 **bucket policy** (`PublicReadGetObject`), **ECR repository policy** (`lambda.amazonaws.com` may pull images), Function URL permission `principal = "*"` |
 
 ### The execution role (the hat your Lambda wears)
 ```hcl
