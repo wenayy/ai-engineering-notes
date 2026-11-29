@@ -33,7 +33,7 @@ Also: [syntax cheat-sheet](agentic-ai/cheat-sheet.md) · [build your own agent](
 | Week 4 | Alex: Aurora, agent orchestra with SQS, frontend, enterprise grade | [week-4](ai-in-production/week-4.md) | [prod_w4.mp4](assets/videos/prod_w4.mp4) |
 | Finale | Bedrock AgentCore + Strands | [finale](ai-in-production/finale.md) | [prod_finale.mp4](assets/videos/prod_finale.mp4) |
 
-Also: [changes since the videos](ai-in-production/changes-since-videos.md) · [dictionary](ai-in-production/dictionary.md) · [command cheat sheet](ai-in-production/cheat-sheet.md) · [interview questions](ai-in-production/interview-questions.md)
+Also: [Linux & command line](ai-in-production/linux.md) · [changes since the videos](ai-in-production/changes-since-videos.md) · [dictionary](ai-in-production/dictionary.md) · [command cheat sheet](ai-in-production/cheat-sheet.md) · [interview questions](ai-in-production/interview-questions.md)
 
 ![The agent loop](assets/gifs/01_agent_loop.gif)
 

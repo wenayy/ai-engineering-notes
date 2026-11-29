@@ -14,7 +14,7 @@
 | 4 | Alex 5–8: Aurora, **5-agent orchestra with SQS**, frontend, enterprise grade | SQS, Data API, tools vs structured outputs, guardrails, observability | [week-4](week-4.md) | [▶](../assets/videos/prod_w4.mp4) |
 | 🎓 | Bedrock **AgentCore** + Strands | deploy an agent in 3 commands | [finale](finale.md) | [▶](../assets/videos/prod_finale.mp4) |
 
-Extras: [📖 dictionary](dictionary.md) · [⚡ cheat sheet](cheat-sheet.md) · [🎤 interview questions](interview-questions.md) · [🔄 changes since the videos](changes-since-videos.md)
+Extras: [🐧 Linux & command line](linux.md) · [📖 dictionary](dictionary.md) · [⚡ cheat sheet](cheat-sheet.md) · [🎤 interview questions](interview-questions.md) · [🔄 changes since the videos](changes-since-videos.md)
 
 ## 🧭 Learning path (order that makes it stick)
 1. **Changes since the videos** (5 min) — so lectures don't confuse you.
